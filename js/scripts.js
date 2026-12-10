@@ -4,13 +4,7 @@
 * Licensed under MIT (https://github.com/StartBootstrap/startbootstrap-business-casual/blob/master/LICENSE)
 */
 // Highlights current date on contact page
-window.addEventListener('DOMContentLoaded', () => {
-
-    const listHoursArray = document.querySelectorAll('.list-hours li');
-    const today = new Date().getDay();
-
-    if (listHoursArray.length > today) {
-        listHoursArray[today].classList.add('today');
-    }
-
-});
+window.addEventListener('DOMContentLoaded', event => {
+    const listHoursArray = document.body.querySelectorAll('.list-hours li');
+    listHoursArray[new Date().getDay()].classList.add(('today'));
+})

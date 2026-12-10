@@ -1,0 +1,13 @@
+body{
+    background-image: url("../assets/img/bg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.section-content{
+    color: white;
+    margin: 5rem 5rem;
+    border-radius: 0.5rem;
+}
