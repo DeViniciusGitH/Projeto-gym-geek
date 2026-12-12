@@ -8,25 +8,25 @@ O template base é o **Business Casual** (um site de cafeteria), que já está
 disponível no repositório do professor:
 👉 https://github.com/ProfessorDurvaldo/Template-Cafeteria
 
-> Quer ver como o template fica antes de mexer? Dê uma olhada na demo do original:
+> Quer ver como o template fica antes de mexer? Dá uma olhada na demo do original:
 > https://startbootstrap.com/previews/business-casual
 
-O objetivo é **alterar os textos, as imagens e as cores** para que o site
+O objetivo é vocês **alterarem os textos, as imagens e as cores** para que o site
 tenha a "cara" do estabelecimento escolhido — e, de quebra, praticar o uso do
-**Bootstrap** pra ajustar o visual sem precisar escrever CSS. Não precisa criar
+**Bootstrap** pra ajustar o visual sem precisar escrever CSS. Ninguém precisa criar
 nada do zero: o desafio é **entender o código que já existe e modificá-lo**.
 
 ---
 
 ## ✅ Resumo do que precisa ser feito
 
-- [x] Baixar e abrir o template no navegador
-- [x] Trocar **todos os textos** (nome, descrições, botões, rodapé...)
-- [x] Trocar **as imagens** pelas do seu estabelecimento
-- [x] Mudar **as cores** para combinar com o tema
-- [x] Usar **classes do Bootstrap** para ajustar layout e aparência
-- [x] Conferir se funciona em todas as páginas
-- [x] Entregar (ver seção "Como entregar" no final)
+- [ ] Baixar e abrir o template no navegador
+- [ ] Trocar **todos os textos** (nome, descrições, botões, rodapé...)
+- [ ] Trocar **as imagens** pelas do seu estabelecimento
+- [ ] Mudar **as cores** para combinar com o tema
+- [ ] Usar **classes do Bootstrap** para ajustar layout e aparência
+- [ ] Conferir se funciona em todas as páginas
+- [ ] Entregar (ver seção "Como entregar" no final)
 
 ---
 
@@ -40,7 +40,7 @@ O template já está pronto no GitHub do professor. É só baixar:
 4. Abra a pasta no **VS Code** (Arquivo → Abrir Pasta).
 5. Dê dois cliques no `index.html` para abrir no navegador e ver o site rodando.
 
-> 🧑‍💻 Quem já sabe de Git pode clonar em vez de baixar o ZIP:
+> 🧑‍💻 Quem já manja de Git pode clonar em vez de baixar o ZIP:
 > ```
 > git clone https://github.com/ProfessorDurvaldo/Template-Cafeteria.git
 > ```
@@ -193,7 +193,7 @@ Este template **já vem com o Bootstrap incluído**. Na prática, isso quer dize
 você consegue mudar MUITA coisa na aparência só adicionando **classes** nas tags
 HTML — sem precisar mexer no arquivo CSS.
 
-**O que é uma classe?** É aquele `class="..."` dentro da tag. As palavras
+**O que é uma classe?** É aquele pedacinho `class="..."` dentro da tag. As palavras
 ali dentro são comandos de estilo do Bootstrap. Você pode juntar várias, separadas
 por espaço:
 
@@ -318,14 +318,14 @@ Google Fonts no `<head>` de cada página. Quem quiser deixar mais personalizado 
 
 ## 📋 Checklist antes de entregar
 
-- [x] O título da aba (`<title>`) foi trocado em **todas** as páginas
-- [x] Não sobrou **nenhum** texto em inglês do template original
-- [x] Todas as imagens foram trocadas pelas do meu estabelecimento
-- [x] As cores combinam com o tema escolhido
-- [x] Usei classes do **Bootstrap** para personalizar (não deixei tudo igual ao original)
-- [x] O rodapé tem o nome do estabelecimento e o ano atual
-- [x] Testei as 4 páginas e todos os links do menu funcionam
-- [x] O layout não quebrou (nenhuma tag apagada por engano)
+- [ ] O título da aba (`<title>`) foi trocado em **todas** as páginas
+- [ ] Não sobrou **nenhum** texto em inglês do template original
+- [ ] Todas as imagens foram trocadas pelas do meu estabelecimento
+- [ ] As cores combinam com o tema escolhido
+- [ ] Usei classes do **Bootstrap** para personalizar (não deixei tudo igual ao original)
+- [ ] O rodapé tem o nome do estabelecimento e o ano atual
+- [ ] Testei as 4 páginas e todos os links do menu funcionam
+- [ ] O layout não quebrou (nenhuma tag apagada por engano)
 
 ---
 
