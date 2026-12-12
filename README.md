@@ -33,7 +33,7 @@ Veja a página publicada no GitHub Pages:
 
 1. Clone o repositório:
    ```bash
-   git clone https://github.com
+   git clone https://github.com/Projeto-gym-geek
    ```
 2. Abra o arquivo `index.html` diretamente no navegador ou via *Live Server*.
 
